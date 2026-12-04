@@ -4,7 +4,6 @@
 
 Une sous-page « description de produit » qui **change de peau selon l'article** : une paire de chaussettes de tennis et un vélo Gravel Van Rysel n'ont plus le même moule. Le ton, la mise en page, les couleurs, les fonctionnalités et le niveau de détail s'adaptent au produit **et** au niveau de l'utilisateur.
 
-**Démo :** https://claude.ai/artifact/6LRbuWuTp65jceJ2eotDTj
 **Fichier unique :** `decathlon-cameleon.html` (HTML + CSS + JS, aucun build, aucune dépendance à installer)
 
 ---
